@@ -1,21 +1,21 @@
-# Salon Éclat
+﻿# Salon Éclat
 
-Site vitrine d’un salon de coiffure à Pointe-Noire (Congo).  
-Projet réalisé dans le cadre de l’Akieni Academy (HTML / CSS / Git).
+Site vitrine d'un salon de coiffure à Pointe-Noire (Congo).
+Projet réalisé dans le cadre de l'Akieni Academy (HTML / CSS / Git).
 
 Le site présente le salon, ses prestations et un formulaire pour prendre rendez-vous.
 
 ## Pages
 
-1. **Accueil** (`index.html`) — présentation du salon, aperçu des services et appel à réserver  
-2. **Services** (`services.html`) — 4 prestations avec tarifs indicatifs  
-3. **Contact** (`contact.html`) — infos pratiques + formulaire de contact  
+1. **Accueil** (`index.html`) : présentation du salon, aperçu des services et appel à réserver
+2. **Services** (`services.html`) : 4 prestations avec tarifs indicatifs
+3. **Contact** (`contact.html`) : infos pratiques et formulaire de contact
 
 ## Comment ça marche
 
-Rien de compliqué : c’est un site statique, sans serveur ni base de données.
+Rien de compliqué : c'est un site statique, sans serveur ni base de données.
 
-1. Le visiteur arrive sur l’accueil et découvre le salon.
+1. Le visiteur arrive sur l'accueil et découvre le salon.
 2. Il peut consulter les services (coupe, tresses, coloration, soins).
 3. Pour réserver, il va sur Contact et remplit le formulaire (validation HTML5 côté navigateur).
 4. La navigation fonctionne sur les 3 pages, y compris sur mobile (menu en CSS).
@@ -39,5 +39,5 @@ Puis va sur `http://localhost:8080`.
 
 ## Auteur
 
-HIRWA Jean Baptiste  
+Made by HIRWA Jean Baptiste
 © 2026 Salon Éclat. Tous droits réservés.
