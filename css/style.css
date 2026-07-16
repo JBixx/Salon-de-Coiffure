@@ -626,7 +626,7 @@ p { margin: 0 0 1em; }
 
 .soft { color: var(--ink-soft); font-size: 0.95rem; }
 
-/* Responsive tablette */
+/* Responsive tablette (breakpoint 768px) */
 @media (max-width: 768px) {
   .hero .container {
     grid-template-columns: 1fr;
