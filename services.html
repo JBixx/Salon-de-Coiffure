@@ -18,7 +18,10 @@
       <a href="index.html" class="logo">Salon <span>Éclat</span></a>
 
       <input type="checkbox" id="nav-check" class="nav-check">
-      <label for="nav-check" class="nav-toggle" aria-label="Ouvrir le menu"><span></span></label>
+      <label for="nav-check" class="nav-toggle">
+        <span class="visually-hidden">Ouvrir le menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </label>
 
       <div class="nav-panel">
         <ul class="nav-links">
@@ -42,7 +45,8 @@
 
     <section class="section">
       <div class="container">
-        <div class="grid grid-2 services-grid" aria-label="Liste des prestations">
+        <h2 class="visually-hidden">Liste des prestations</h2>
+        <div class="grid grid-2 services-grid">
 
           <article class="card service-card">
             <img class="card-media" src="assets/coupe-femme.jpg" alt="Coupe et coiffage femme" width="474" height="710">
@@ -124,7 +128,7 @@
           <p class="footer-intro">Salon de coiffure à Pointe-Noire. Coupes, tresses, colorations et soins capillaires pour toutes les textures.</p>
         </div>
         <div>
-          <h4>Navigation</h4>
+          <h3>Navigation</h3>
           <ul>
             <li><a href="index.html">Accueil</a></li>
             <li><a href="services.html">Services</a></li>
@@ -132,7 +136,7 @@
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h3>Contact</h3>
           <ul>
             <li>Avenue Charles de Gaulle, Pointe-Noire</li>
             <li>+242 06 000 00 00</li>

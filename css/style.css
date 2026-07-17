@@ -170,9 +170,21 @@ p { margin: 0 0 1em; }
   justify-content: center;
 }
 
-.nav-toggle span,
-.nav-toggle span::before,
-.nav-toggle span::after {
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.nav-toggle-icon,
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
   display: block;
   width: 24px;
   height: 2px;
@@ -180,15 +192,15 @@ p { margin: 0 0 1em; }
   position: relative;
 }
 
-.nav-toggle span::before,
-.nav-toggle span::after {
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
   content: "";
   position: absolute;
   left: 0;
 }
 
-.nav-toggle span::before { top: -7px; }
-.nav-toggle span::after { top: 7px; }
+.nav-toggle-icon::before { top: -7px; }
+.nav-toggle-icon::after { top: 7px; }
 
 /* Boutons */
 .btn {
@@ -455,7 +467,7 @@ p { margin: 0 0 1em; }
   margin-bottom: 2.5rem;
 }
 
-.footer-grid h4 {
+.footer-grid h3 {
   color: var(--gold-light);
   font-size: 0.95rem;
   text-transform: uppercase;
@@ -612,7 +624,7 @@ p { margin: 0 0 1em; }
   border-left: 4px solid var(--berry);
 }
 
-.info-card h4 {
+.info-card h2 {
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
